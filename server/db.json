@@ -1,0 +1,29 @@
+{
+  "bookings": [
+    {
+      "id": "booking_1780266670545_k5mwg5j3m",
+      "nombre": "Juan Perez",
+      "email": "j.diaz.orsola@gmail.com",
+      "motivo": "Reunión de prueba del sistema de reservas",
+      "fecha": "2026-06-02",
+      "hora": "09:00",
+      "status": "confirmed",
+      "googleEventId": "9mg494lg1m3p0mmpopfdlg575o",
+      "meetLink": "https://meet.google.com/bzv-opjx-ptb",
+      "createdAt": "2026-05-31T22:31:10.545Z"
+    },
+    {
+      "id": "booking_1780266835570_ubgx2pamm",
+      "nombre": "Erika Soto",
+      "email": "josadior@gmail.com",
+      "motivo": "Prueba",
+      "fecha": "2026-06-12",
+      "hora": "14:00",
+      "status": "confirmed",
+      "googleEventId": "o41i3b3k89tcvd86ba2n5gi47s",
+      "meetLink": "https://meet.google.com/bdy-uojg-gyx",
+      "createdAt": "2026-05-31T22:33:55.570Z"
+    }
+  ],
+  "locks": []
+}
